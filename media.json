@@ -1,9 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "checkedAt": "2026-11-25T06:46:17.717Z",
   "sourceName": "물고기뮤직·임영웅 공식 YouTube",
   "videos": [
+    {
+      "videoId": "5aoEJr3DNeQ",
+      "title": "임영웅 2027 시즌그리팅 - GIANT HERO in a mini world TEASER",
+      "name": "임영웅 2027 시즌그리팅 - GIANT HERO in a mini world TEASER",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-07T23:00:39+00:00",
+      "publishDateKST": "2026-12-08",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5aoEJr3DNeQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5aoEJr3DNeQ"
+    },
     {
       "videoId": "WTKMNQqxi8k",
       "title": "[임영웅 | 아임 히어로 더 스타디움 2] IMHERO THE STADIUM 2 SCREENX 예고편",
@@ -837,16 +851,16 @@
       "label": "공식 YouTube 자동확인",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3WZlO2Zl8NE1yIUgtwUtQw",
       "status": "verified",
-      "attemptedAt": "2026-12-07T05:56:54.771Z",
-      "date": "2026-12-07T05:56:54.771Z",
-      "lastSuccessAt": "2026-12-07T05:56:54.771Z"
+      "attemptedAt": "2026-12-08T09:38:40.169Z",
+      "date": "2026-12-08T09:38:40.169Z",
+      "lastSuccessAt": "2026-12-08T09:38:40.169Z"
     },
     {
       "id": "official-gallery",
       "label": "공식 갤러리 자동확인 · 마지막 정상 자료 유지",
       "url": "https://www.mulgogimusic.com/",
       "status": "unavailable",
-      "attemptedAt": "2026-12-07T05:56:54.771Z",
+      "attemptedAt": "2026-12-08T09:38:40.169Z",
       "lastSuccessAt": "2026-11-25T06:46:17.717Z",
       "error": "source unavailable or invalid"
     }
