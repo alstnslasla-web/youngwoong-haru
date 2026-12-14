@@ -1,9 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "checkedAt": "2026-11-25T06:46:17.717Z",
   "sourceName": "물고기뮤직·임영웅 공식 YouTube",
   "videos": [
+    {
+      "videoId": "aEhNElFwmIk",
+      "title": "대한의 잔치 시작, 소리의 탄생 | IM HERO 10 x IM HERO the stadium2 비하인드 part 1",
+      "name": "대한의 잔치 시작, 소리의 탄생 | IM HERO 10 x IM HERO the stadium2 비하인드 part 1",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-14T09:16:03+00:00",
+      "publishDateKST": "2026-12-14",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aEhNElFwmIk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aEhNElFwmIk"
+    },
     {
       "videoId": "5aoEJr3DNeQ",
       "title": "임영웅 2027 시즌그리팅 - GIANT HERO in a mini world TEASER",
@@ -851,16 +865,16 @@
       "label": "공식 YouTube 자동확인",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3WZlO2Zl8NE1yIUgtwUtQw",
       "status": "verified",
-      "attemptedAt": "2026-12-13T11:27:33.019Z",
-      "date": "2026-12-13T11:27:33.019Z",
-      "lastSuccessAt": "2026-12-13T11:27:33.019Z"
+      "attemptedAt": "2026-12-14T12:11:54.561Z",
+      "date": "2026-12-14T12:11:54.561Z",
+      "lastSuccessAt": "2026-12-14T12:11:54.561Z"
     },
     {
       "id": "official-gallery",
       "label": "공식 갤러리 자동확인 · 마지막 정상 자료 유지",
       "url": "https://www.mulgogimusic.com/",
       "status": "unavailable",
-      "attemptedAt": "2026-12-13T11:27:33.019Z",
+      "attemptedAt": "2026-12-14T12:11:54.561Z",
       "lastSuccessAt": "2026-11-25T06:46:17.717Z",
       "error": "source unavailable or invalid"
     }
