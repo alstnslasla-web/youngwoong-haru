@@ -1,9 +1,65 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "checkedAt": "2026-11-25T06:46:17.717Z",
   "sourceName": "물고기뮤직·임영웅 공식 YouTube",
   "videos": [
+    {
+      "videoId": "fbbDQM6UcGQ",
+      "title": "임영웅×딩고뮤직 킬링보이스 비하인드 03",
+      "name": "임영웅×딩고뮤직 킬링보이스 비하인드 03",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-22T21:16:04+00:00",
+      "publishDateKST": "2026-12-23",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fbbDQM6UcGQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=fbbDQM6UcGQ"
+    },
+    {
+      "videoId": "jvtMLRNx5Kg",
+      "title": "임영웅×딩고뮤직 킬링보이스 비하인드 02",
+      "name": "임영웅×딩고뮤직 킬링보이스 비하인드 02",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-22T10:00:24+00:00",
+      "publishDateKST": "2026-12-22",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jvtMLRNx5Kg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jvtMLRNx5Kg"
+    },
+    {
+      "videoId": "3jcHG8Co32s",
+      "title": "킬링보이스에 임하는 임영웅의 자세🙏 | 임영웅×딩고뮤직 킬링보이스 비하인드 01",
+      "name": "킬링보이스에 임하는 임영웅의 자세🙏 | 임영웅×딩고뮤직 킬링보이스 비하인드 01",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-22T09:30:29+00:00",
+      "publishDateKST": "2026-12-22",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3jcHG8Co32s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3jcHG8Co32s"
+    },
+    {
+      "videoId": "sg4Hqy_DylM",
+      "title": "2027년을 미리 만나는 거대 영웅의 하루 🧑‍🧒🩵 | 임영웅 2027 시즌 그리팅 'GIANT HERO in a mini world' 비하인드",
+      "name": "2027년을 미리 만나는 거대 영웅의 하루 🧑‍🧒🩵 | 임영웅 2027 시즌 그리팅 'GIANT HERO in a mini world' 비하인드",
+      "channelName": "임영웅",
+      "channelId": "UC3WZlO2Zl8NE1yIUgtwUtQw",
+      "official": true,
+      "publishDate": "2026-12-22T08:00:37+00:00",
+      "publishDateKST": "2026-12-22",
+      "durationSeconds": 0,
+      "category": "video",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sg4Hqy_DylM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sg4Hqy_DylM"
+    },
     {
       "videoId": "M4mbgYLnewU",
       "title": "임영웅 2027 시즌 그리팅 - GIANT HERO in a mini world 하이라이트✨",
@@ -893,16 +949,16 @@
       "label": "공식 YouTube 자동확인",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3WZlO2Zl8NE1yIUgtwUtQw",
       "status": "verified",
-      "attemptedAt": "2026-12-22T05:22:06.327Z",
-      "date": "2026-12-22T05:22:06.327Z",
-      "lastSuccessAt": "2026-12-22T05:22:06.327Z"
+      "attemptedAt": "2026-12-23T04:38:21.605Z",
+      "date": "2026-12-23T04:38:21.605Z",
+      "lastSuccessAt": "2026-12-23T04:38:21.605Z"
     },
     {
       "id": "official-gallery",
       "label": "공식 갤러리 자동확인 · 마지막 정상 자료 유지",
       "url": "https://www.mulgogimusic.com/",
       "status": "unavailable",
-      "attemptedAt": "2026-12-22T05:22:06.327Z",
+      "attemptedAt": "2026-12-23T04:38:21.605Z",
       "lastSuccessAt": "2026-11-25T06:46:17.717Z",
       "error": "source unavailable or invalid"
     }
